@@ -13,7 +13,7 @@
             <li class="has-submenu">
                 <a href="#" id="btn-cadastro">Cadastro <span>▼</span></a>
                <ul class="submenu" id="submenu-cadastro">
-                    <li><a href="#" class="link-menu" data-pagina="clientes.php">Clientes</a></li>
+                    <li><a href="#" class="link-menu" data-pagina="lista-clientes.php">Clientes</a></li>
                     <li><a href="#" class="link-menu" data-pagina="produtos.php">Produtos</a></li>
                     <li><a href="#" class="link-menu" data-pagina="fornecedores.php">Fornecedores</a></li>
                 </ul>
